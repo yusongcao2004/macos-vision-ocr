@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "pages": [
+    {
+      "source": "columns.png",
+      "page": 1,
+      "width": 1200,
+      "height": 600,
+      "lines": [
+        {"text": "Paper boats", "box": [0.075, 0.21, 0.22, 0.08]},
+        {"text": "Glass jars", "box": [0.075, 0.44, 0.18, 0.08]},
+        {"text": "Grüne Töpfe", "box": [0.596, 0.31, 0.23, 0.08]},
+        {"text": "Zwölf Gläser", "box": [0.596, 0.70, 0.23, 0.08]}
+      ]
+    },
+    {
+      "source": "cover.pdf",
+      "page": 1,
+      "width": 1200,
+      "height": 600,
+      "lines": [
+        {"text": "Copper tray", "box": [0.08, 0.18, 0.22, 0.08]},
+        {"text": "Blue handle", "box": [0.08, 0.71, 0.22, 0.08]}
+      ]
+    }
+  ]
+}

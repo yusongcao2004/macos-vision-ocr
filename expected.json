@@ -1,0 +1,22 @@
+{
+  "pages": [
+    {
+      "source": "columns.png",
+      "page": 1,
+      "lines": [
+        {"text": "Paper boats", "region": [0.10, 0.18, 0.32, 0.32]},
+        {"text": "Glass jars", "region": [0.10, 0.55, 0.32, 0.69]},
+        {"text": "Grüne Töpfe", "region": [0.63, 0.28, 0.87, 0.42]},
+        {"text": "Zwölf Gläser", "region": [0.63, 0.67, 0.87, 0.81]}
+      ]
+    },
+    {
+      "source": "cover.pdf",
+      "page": 1,
+      "lines": [
+        {"text": "Copper tray", "region": [0.10, 0.15, 0.32, 0.29]},
+        {"text": "Blue handle", "region": [0.10, 0.68, 0.32, 0.82]}
+      ]
+    }
+  ]
+}
