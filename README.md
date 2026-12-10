@@ -1,5 +1,7 @@
 # macos-vision-ocr
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use this tool to check whether text appears in the right place on a page. On macOS, `read` asks Vision to recognize a PNG or the first page of a PDF. It writes UTF-8 JSON with the filename, page number, displayed dimensions and a box for each line. I can check a saved result with Python 3.9 or later.
 
 ## Check a misplaced line
